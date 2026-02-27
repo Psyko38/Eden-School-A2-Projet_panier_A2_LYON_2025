@@ -1,0 +1,2633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?PowerDesigner AppLocale="UTF16" ID="{81E465CA-F4AF-4ED2-9B08-9F400C82DA74}" Label="" LastModificationDate="1764075647" Name="MCD Cuissine" Objects="83" Symbols="25" Type="{1E597170-9350-11D1-AB3C-0020AF71E433}" signature="CDM_DATA_MODEL_XML" version="15.1.0.2850"?>
+<!-- Veuillez ne pas modifier ce fichier -->
+
+<Model xmlns:a="attribute" xmlns:c="collection" xmlns:o="object">
+
+<o:RootObject Id="o1">
+<c:Children>
+<o:Model Id="o2">
+<a:ObjectID>81E465CA-F4AF-4ED2-9B08-9F400C82DA74</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1763990216</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064533</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:PackageOptionsText>[FolderOptions]
+
+[FolderOptions\Conceptual Data Objects]
+GenerationCheckModel=Yes
+GenerationPath=
+GenerationOptions=
+GenerationTasks=
+GenerationTargets=
+GenerationSelections=
+
+[FolderOptions\CheckModel]
+
+[FolderOptions\CheckModel\Package]
+
+[FolderOptions\CheckModel\Package\GenrCircularityYes]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Package\GenrCircularityNo]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Package\ShortcutUniqCode]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=No
+
+[FolderOptions\CheckModel\Package\ChildShortcut]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine]
+
+[FolderOptions\CheckModel\Domaine\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine\CheckNumParam]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine\CheckPrecSupLng]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine\CheckUndefDttp]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Domaine\CheckOtherDttp]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information]
+
+[FolderOptions\CheckModel\Information\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\InfoNotUsed]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\InfoUsedSevTime]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\InfoDiffDomn]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\CheckNumParam]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\CheckPrecSupLng]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\CheckUndefDttp]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Information\CheckOtherDttp]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité]
+
+[FolderOptions\CheckModel\Entité\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\MaxLen - NAME]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\MaxLen - CODE]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttNoAttrNo]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttNbSerials]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttNoAttrYes]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EmptyCollYesYes]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttSamePrnt]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttMultInhr]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\EnttSevInhr]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité\PidtfInhrAtt]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Attribut d&#39;entité]
+
+[FolderOptions\CheckModel\Entité.Attribut d&#39;entité\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Attribut d&#39;entité\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Identifiant]
+
+[FolderOptions\CheckModel\Entité.Identifiant\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Identifiant\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Identifiant\EmptyColl - PENTCOL]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Identifiant\CheckIncludeColl - Entt]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Entité.Identifiant\IdtfChildPIdtf]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation]
+
+[FolderOptions\CheckModel\Relation\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\RlshReflexiveDeptYes]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\RlshReflexiveDeptNo]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\RlshBject]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\RlshMnyMny]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Relation\RlshDepdChild]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association]
+
+[FolderOptions\CheckModel\Association\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscNbLink]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscNbIdLink1]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscNbIdLink2]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscIdPass]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscBject]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscMaxCard]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscReflex]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Association\AsscMnyMny]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Héritage]
+
+[FolderOptions\CheckModel\Héritage\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Héritage\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Héritage\EmptyColl - CHILDCOL]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Réplication]
+
+[FolderOptions\CheckModel\Réplication\PartialReplication]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Règle de gestion]
+
+[FolderOptions\CheckModel\Règle de gestion\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Règle de gestion\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Règle de gestion\EmptyColl - OBJCOL]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Objet étendu]
+
+[FolderOptions\CheckModel\Objet étendu\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Objet étendu\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Lien étendu]
+
+[FolderOptions\CheckModel\Lien étendu\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Lien étendu\UniqueCode]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Fichier]
+
+[FolderOptions\CheckModel\Fichier\UniqueNom]
+CheckSeverity=No
+FixRequested=No
+CheckRequested=Yes
+
+[FolderOptions\CheckModel\Fichier\CheckPathExists]
+CheckSeverity=Yes
+FixRequested=No
+CheckRequested=Yes</a:PackageOptionsText>
+<a:ModelOptionsText>[ModelOptions]
+
+[ModelOptions\Conceptual options]
+CaseSensitive=No
+DisplayName=Yes
+EnableTrans=No
+EnableRequirements=No
+InfoUnique=Yes
+AllowReuse=Yes
+InfoAllowReuse=Yes
+Notation=2
+RlshUnique=Yes
+DefaultDttp=
+DomnCopyDttp=Yes
+DomnCopyChck=No
+DomnCopyRule=No
+DomnCopyExat=No
+DomnCopyMand=No
+DttpFullName=Yes
+
+[ModelOptions\Conceptual options\NamingOptionsTemplates]
+
+[ModelOptions\Conceptual options\ClssNamingOptions]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FILO]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FILO\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=&quot;\/:*?&lt;&gt;|&quot;
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FILO\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_. &quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMEOBJ]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMEOBJ\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMEOBJ\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMELNK]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMELNK\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\FRMELNK\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\DefaultClass]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\DefaultClass\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\DefaultClass\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMPCKG]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMPCKG\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMPCKG\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMDOMN]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMDOMN\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMDOMN\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\INFO]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\INFO\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\INFO\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ENTT]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ENTT\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ENTT\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\IDTF]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\IDTF\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\IDTF\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\RLSH]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\RLSH\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\RLSH\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ASSC]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ASSC\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\ASSC\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMINHR]
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMINHR\Name]
+Template=
+MaxLen=254
+Case=M
+ValidChar=
+InvldChar=
+AllValid=Yes
+NoAccent=No
+DefaultChar=_
+Script=.convert_name(%Name%,&quot;_&quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Conceptual options\ClssNamingOptions\CDMINHR\Code]
+Template=
+MaxLen=254
+Case=U
+ValidChar=&#39;a&#39;-&#39;z&#39;,&#39;A&#39;-&#39;Z&#39;,&#39;0&#39;-&#39;9&#39;,&quot;_&quot;
+InvldChar=
+AllValid=No
+NoAccent=Yes
+DefaultChar=_
+Script=.convert_code(%Code%,&quot; &quot;)
+ConvTable=
+ConvTablePath=%_HOME%\Fichiers de ressources\Tables de conversion
+
+[ModelOptions\Generate]
+
+[ModelOptions\Generate\Pdm]
+CheckModel=Yes
+SaveLinks=Yes
+NameToCode=No
+BuildTrgr=No
+TablePrefix=
+RefrUpdRule=RESTRICT
+RefrDelRule=RESTRICT
+IndxPKName=%TABLE%_PK
+IndxAKName=%TABLE%_AK
+IndxFKName=%REFR%_FK
+IndxThreshold=
+ClassPrefix=
+ColnFKName=%.3:PARENT%_%COLUMN%
+ColnFKNameUse=No
+
+[ModelOptions\Generate\Oom]
+CheckModel=Yes
+SaveLinks=Yes
+NameToCode=Yes
+
+[ModelOptions\Generate\Ldm]
+CheckModel=Yes
+SaveLinks=Yes
+NameToCode=No
+PreserveMode=Yes</a:ModelOptionsText>
+<c:GeneratedModels>
+<o:Shortcut Id="o3">
+<a:ObjectID>EA98470F-0D57-4CEF-806A-91B6D4EFFF81</a:ObjectID>
+<a:Name>MLD Cuissine</a:Name>
+<a:Code>MLD_CUISSINE</a:Code>
+<a:CreationDate>1763992229</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763992229</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetStereotype/>
+<a:TargetID>1FCBFB97-F6A0-4BC6-A873-909072247E2C</a:TargetID>
+<a:TargetClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetClassID>
+</o:Shortcut>
+<o:Shortcut Id="o4">
+<a:ObjectID>00C3A08A-7783-412F-AB4D-E115BB8012B0</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764064951</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064951</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetStereotype/>
+<a:TargetID>F190ABD3-A907-42B9-84C3-A5B8311C40C2</a:TargetID>
+<a:TargetClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetClassID>
+</o:Shortcut>
+<o:Shortcut Id="o5">
+<a:ObjectID>12B9FA9E-B8D5-4E98-BBB2-76060718C6FE</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764065270</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065270</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetStereotype/>
+<a:TargetID>54ACE584-4D96-4186-8800-C4B1434891C5</a:TargetID>
+<a:TargetClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetClassID>
+</o:Shortcut>
+<o:Shortcut Id="o6">
+<a:ObjectID>B34AD3BC-DB7B-4139-8C58-391DB7B932CE</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764068267</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068267</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetStereotype/>
+<a:TargetID>D6B12EA7-2A56-4EAE-B079-FB2F10B10F63</a:TargetID>
+<a:TargetClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetClassID>
+</o:Shortcut>
+</c:GeneratedModels>
+<c:ConceptualDiagrams>
+<o:ConceptualDiagram Id="o7">
+<a:ObjectID>56B228C3-571D-4E2F-B813-2E92D7DDEA2C</a:ObjectID>
+<a:Name>Diagramme_1</a:Name>
+<a:Code>DIAGRAMME_1</a:Code>
+<a:CreationDate>1763990217</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064533</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DisplayPreferences>[DisplayPreferences]
+
+[DisplayPreferences\CDM]
+
+[DisplayPreferences\General]
+Adjust to text=Yes
+Snap Grid=No
+Constrain Labels=Yes
+Display Grid=No
+Show Page Delimiter=Yes
+Grid size=0
+Graphic unit=2
+Window color=255, 255, 255
+Background image=
+Background mode=8
+Watermark image=
+Watermark mode=8
+Show watermark on screen=No
+Gradient mode=0
+Gradient end color=255, 255, 255
+Show Swimlane=No
+SwimlaneVert=Yes
+TreeVert=No
+CompDark=0
+
+[DisplayPreferences\Object]
+Mode=2
+Trunc Length=40
+Word Length=40
+Word Text=!&quot;&quot;#$%&amp;&#39;()*+,-./:;&lt;=&gt;?@[\]^_`{|}~
+Shortcut IntIcon=Yes
+Shortcut IntLoct=Yes
+Shortcut IntFullPath=No
+Shortcut IntLastPackage=Yes
+Shortcut ExtIcon=Yes
+Shortcut ExtLoct=No
+Shortcut ExtFullPath=No
+Shortcut ExtLastPackage=Yes
+Shortcut ExtIncludeModl=Yes
+EObjShowStrn=Yes
+ExtendedObject.Comment=No
+ExtendedObject.IconPicture=No
+ExtendedObject_SymbolLayout=&lt;Form&gt;[CRLF] &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Nom de l&amp;#39;objet&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF] &lt;Separator Name=&quot;Séparateur&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Commentaire&quot; Attribute=&quot;Comment&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;LEFT&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;StandardAttribute Name=&quot;Icône&quot; Attribute=&quot;IconPicture&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF]&lt;/Form&gt;
+ELnkShowStrn=Yes
+ELnkShowName=Yes
+ExtendedLink_SymbolLayout=&lt;Form&gt;[CRLF] &lt;Form Name=&quot;Centre&quot; &gt;[CRLF]  &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF]  &lt;StandardAttribute Name=&quot;Nom&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;/Form&gt;[CRLF] &lt;Form Name=&quot;Source&quot; &gt;[CRLF] &lt;/Form&gt;[CRLF] &lt;Form Name=&quot;Destination&quot; &gt;[CRLF] &lt;/Form&gt;[CRLF]&lt;/Form&gt;
+FileObject.Stereotype=No
+FileObject.DisplayName=Yes
+FileObject.LocationOrName=No
+FileObject.IconPicture=No
+FileObject.IconMode=Yes
+FileObject_SymbolLayout=&lt;Form&gt;[CRLF] &lt;StandardAttribute Name=&quot;Stéréotype&quot; Attribute=&quot;Stereotype&quot; Prefix=&quot;&amp;lt;&amp;lt;&quot; Suffix=&quot;&amp;gt;&amp;gt;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;ExclusiveChoice Name=&quot;Choix exclusif&quot; Mandatory=&quot;Yes&quot; Display=&quot;HorizontalRadios&quot; &gt;[CRLF]  &lt;StandardAttribute Name=&quot;Nom&quot; Attribute=&quot;DisplayName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF]  &lt;StandardAttribute Name=&quot;Emplacement&quot; Attribute=&quot;LocationOrName&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;No&quot; /&gt;[CRLF] &lt;/ExclusiveChoice&gt;[CRLF] &lt;StandardAttribute Name=&quot;Icône&quot; Attribute=&quot;IconPicture&quot; Prefix=&quot;&quot; Suffix=&quot;&quot; Alignment=&quot;CNTR&quot; Caption=&quot;&quot; Mandatory=&quot;Yes&quot; /&gt;[CRLF]&lt;/Form&gt;
+PckgStrn=Yes
+Package.Comment=No
+Package.IconPicture=No
+Package_SymbolLayout=
+Display Model Version=Yes
+EnttAttr=Yes
+PentMode=0
+PentNb=5
+EnttDttp=Yes
+EnttDomn=Yes
+EnttShowDomn=No
+EnttMand=Yes
+EnttCIdf=Yes
+EnttKeyI=Yes
+PentStrn=Yes
+IdtfStrn=Yes
+RlshName=Yes
+RlshRole=Yes
+RlshCard=No
+RlshDmnt=Yes
+RlshStrn=Yes
+InhrName=Yes
+InhrStrn=Yes
+Entity.IconPicture=No
+Entity_SymbolLayout=
+Association.IconPicture=No
+Association_SymbolLayout=
+Inheritance.IconPicture=No
+Inheritance_SymbolLayout=
+EnttStrn=Yes
+EnttCmmt=No
+AsscStrn=Yes
+AsscCmmt=No
+AsscAttr=Yes
+AsscDttp=Yes
+AsscDomn=Yes
+AsscShowDomn=No
+AsscMand=Yes
+AsscDLim=Yes
+AsscNb=5
+PassStrn=1
+LinkRole=Yes
+LinkCard=Yes
+LinkStrn=Yes
+
+[DisplayPreferences\Symbol]
+
+[DisplayPreferences\Symbol\FRMEOBJ]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=6000
+Height=2000
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=64
+Brush gradient color=192 192 192
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 255 128 128
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\FRMELNK]
+CENTERFont=Arial,8,N
+CENTERFont color=0, 0, 0
+Line style=1
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\FILO]
+OBJSTRNFont=Arial,8,N
+OBJSTRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LCNMFont=Arial,8,N
+LCNMFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=3600
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\CDMPCKG]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=3600
+Brush color=255 255 192
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 178 178 178
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\ENTT]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+AttributesFont=Arial,8,N
+AttributesFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+EntityPrimaryAttributeFont=Arial,8,U
+EntityPrimaryAttributeFont color=0, 0, 0
+IdentifiersFont=Arial,8,N
+IdentifiersFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=4000
+Brush color=176 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 170 170
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\RLSH]
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+NAMAFont=Arial,8,N
+NAMAFont color=0, 0, 0
+Line style=1
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 170 170
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\ASSC]
+STRNFont=Arial,8,N
+STRNFont color=0, 0, 0
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+AttributesFont=Arial,8,N
+AttributesFont color=0, 0, 0
+LABLFont=Arial,8,N
+LABLFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Width=4800
+Height=3000
+Brush color=208 208 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\LINK]
+ROLEFont=Arial,8,N
+ROLEFont color=0, 0, 0
+CARDFont=Arial,8,N
+CARDFont color=0, 0, 0
+Line style=1
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\CDMINHR]
+DISPNAMEFont=Arial,8,N
+DISPNAMEFont color=0, 0, 0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=Yes
+Width=1600
+Height=1000
+Brush color=176 255 255
+Fill Color=Yes
+Brush style=6
+Brush bitmap mode=12
+Brush gradient mode=65
+Brush gradient color=255 255 255
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\LINH]
+Line style=1
+Pen=1 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\USRDEPD]
+OBJXSTRFont=Arial,8,N
+OBJXSTRFont color=0, 0, 0
+Line style=1
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=2 0 128 128 255
+Shadow color=192 192 192
+Shadow=0
+
+[DisplayPreferences\Symbol\Free Symbol]
+Free TextFont=Arial,8,N
+Free TextFont color=0, 0, 0
+Line style=0
+AutoAdjustToText=Yes
+Keep aspect=No
+Keep center=No
+Keep size=No
+Brush color=255 255 255
+Fill Color=Yes
+Brush style=1
+Brush bitmap mode=12
+Brush gradient mode=0
+Brush gradient color=118 118 118
+Brush background image=
+Custom shape=
+Custom text mode=0
+Pen=1 0 0 0 255
+Shadow color=192 192 192
+Shadow=0</a:DisplayPreferences>
+<a:PaperSize>(8268, 11693)</a:PaperSize>
+<a:PageMargins>((315,354), (433,354))</a:PageMargins>
+<a:PageOrientation>1</a:PageOrientation>
+<a:PaperSource>1</a:PaperSource>
+<c:Symbols>
+<o:AssociationLinkSymbol Id="o8">
+<a:CreationDate>1763991445</a:CreationDate>
+<a:ModificationDate>1764065176</a:ModificationDate>
+<a:Rect>((-36471,-34019), (-32721,-26570))</a:Rect>
+<a:ListOfPoints>((-34671,-34019),(-34671,-29621),(-32721,-29621),(-32721,-26570))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o9"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o10"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o11"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o12">
+<a:CreationDate>1763991445</a:CreationDate>
+<a:ModificationDate>1764064679</a:ModificationDate>
+<a:Rect>((-33256,-26570), (-31456,-17124))</a:Rect>
+<a:ListOfPoints>((-33256,-17124),(-33256,-26570))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o13"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o10"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o14"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o15">
+<a:CreationDate>1763991530</a:CreationDate>
+<a:ModificationDate>1764065226</a:ModificationDate>
+<a:Rect>((-27720,-26293), (-22633,-17857))</a:Rect>
+<a:ListOfPoints>((-27720,-17857),(-27720,-26293),(-22633,-26293))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o13"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o16"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o17"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o18">
+<a:CreationDate>1763991530</a:CreationDate>
+<a:ModificationDate>1764065226</a:ModificationDate>
+<a:Rect>((-22139,-37226), (-20198,-26293))</a:Rect>
+<a:ListOfPoints>((-20198,-37226),(-20198,-31169),(-22139,-31169),(-22139,-26293))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o19"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o16"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o20"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o21">
+<a:CreationDate>1763991814</a:CreationDate>
+<a:ModificationDate>1764065224</a:ModificationDate>
+<a:Rect>((-49709,-35943), (-47909,-24234))</a:Rect>
+<a:ListOfPoints>((-47909,-35943),(-47909,-27439),(-48579,-27439),(-48579,-24234))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o22"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o23"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o24"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o25">
+<a:CreationDate>1763991814</a:CreationDate>
+<a:ModificationDate>1764065224</a:ModificationDate>
+<a:Rect>((-48579,-24619), (-37143,-15829))</a:Rect>
+<a:ListOfPoints>((-38943,-15829),(-38943,-24619),(-48579,-24619))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o13"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o23"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o26"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o27">
+<a:CreationDate>1764063097</a:CreationDate>
+<a:ModificationDate>1764065245</a:ModificationDate>
+<a:Rect>((-61365,-30989), (-59565,-21366))</a:Rect>
+<a:ListOfPoints>((-59953,-30989),(-59646,-25728),(-59944,-25728),(-59944,-21366))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o28"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o29"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o30"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o31">
+<a:CreationDate>1764063097</a:CreationDate>
+<a:ModificationDate>1764063267</a:ModificationDate>
+<a:Rect>((-60162,-21830), (-37042,-15919))</a:Rect>
+<a:ListOfPoints>((-37042,-15920),(-45167,-15920),(-45167,-21830),(-60162,-21830))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o13"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o29"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o32"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o33">
+<a:CreationDate>1764064358</a:CreationDate>
+<a:ModificationDate>1764064412</a:ModificationDate>
+<a:Rect>((-31063,-19627), (-3664,-16468))</a:Rect>
+<a:ListOfPoints>((-31063,-19627),(-20679,-19627),(-20679,-16468),(-3664,-16468))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o13"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o34"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o35"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o36">
+<a:CreationDate>1764064358</a:CreationDate>
+<a:ModificationDate>1764064414</a:ModificationDate>
+<a:Rect>((-5547,-16468), (-3050,-4862))</a:Rect>
+<a:ListOfPoints>((-5547,-4862),(-4812,-9224),(-3664,-9224),(-3664,-16468))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o37"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o34"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o38"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o39">
+<a:CreationDate>1764064533</a:CreationDate>
+<a:ModificationDate>1764064647</a:ModificationDate>
+<a:Rect>((-29518,-3825), (-16119,-2650))</a:Rect>
+<a:ListOfPoints>((-29518,-3825),(-16119,-3825))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o40"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o41"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o42"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:AssociationLinkSymbol Id="o43">
+<a:CreationDate>1764064533</a:CreationDate>
+<a:ModificationDate>1764064647</a:ModificationDate>
+<a:Rect>((-16119,-5310), (4835,-4037))</a:Rect>
+<a:ListOfPoints>((4835,-4137),(-16119,-4137))</a:ListOfPoints>
+<a:CornerStyle>1</a:CornerStyle>
+<a:ArrowStyle>0</a:ArrowStyle>
+<a:LineColor>16744576</a:LineColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>ROLE 0 Arial,8,N
+CARD 0 Arial,8,N</a:FontList>
+<c:SourceSymbol>
+<o:EntitySymbol Ref="o37"/>
+</c:SourceSymbol>
+<c:DestinationSymbol>
+<o:AssociationSymbol Ref="o41"/>
+</c:DestinationSymbol>
+<c:Object>
+<o:AssociationLink Ref="o44"/>
+</c:Object>
+</o:AssociationLinkSymbol>
+<o:EntitySymbol Id="o37">
+<a:CreationDate>1763990341</a:CreationDate>
+<a:ModificationDate>1764064414</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-9059,-7818), (5409,-2052))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o45"/>
+</c:Object>
+</o:EntitySymbol>
+<o:EntitySymbol Id="o9">
+<a:CreationDate>1763990405</a:CreationDate>
+<a:ModificationDate>1764065176</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-41213,-35709), (-28983,-30915))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o46"/>
+</c:Object>
+</o:EntitySymbol>
+<o:EntitySymbol Id="o19">
+<a:CreationDate>1763990442</a:CreationDate>
+<a:ModificationDate>1764063208</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-25291,-38462), (-12367,-33668))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o47"/>
+</c:Object>
+</o:EntitySymbol>
+<o:EntitySymbol Id="o13">
+<a:CreationDate>1763990476</a:CreationDate>
+<a:ModificationDate>1763992118</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-43660,-20252), (-23784,-12536))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o48"/>
+</c:Object>
+</o:EntitySymbol>
+<o:EntitySymbol Id="o22">
+<a:CreationDate>1763990818</a:CreationDate>
+<a:ModificationDate>1764065178</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-56220,-38805), (-43372,-34011))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o49"/>
+</c:Object>
+</o:EntitySymbol>
+<o:AssociationSymbol Id="o10">
+<a:CreationDate>1763991445</a:CreationDate>
+<a:ModificationDate>1764064679</a:ModificationDate>
+<a:Rect>((-35875,-28330), (-30666,-24811))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o50"/>
+</c:Object>
+</o:AssociationSymbol>
+<o:AssociationSymbol Id="o16">
+<a:CreationDate>1763991530</a:CreationDate>
+<a:ModificationDate>1764065226</a:ModificationDate>
+<a:Rect>((-25329,-28053), (-18320,-24534))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o51"/>
+</c:Object>
+</o:AssociationSymbol>
+<o:AssociationSymbol Id="o23">
+<a:CreationDate>1763991814</a:CreationDate>
+<a:ModificationDate>1764065224</a:ModificationDate>
+<a:Rect>((-52028,-25942), (-45133,-22423))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o52"/>
+</c:Object>
+</o:AssociationSymbol>
+<o:EntitySymbol Id="o28">
+<a:CreationDate>1764063014</a:CreationDate>
+<a:ModificationDate>1764065245</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-68836,-32113), (-57224,-27319))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o53"/>
+</c:Object>
+</o:EntitySymbol>
+<o:AssociationSymbol Id="o29">
+<a:CreationDate>1764063097</a:CreationDate>
+<a:ModificationDate>1764063267</a:ModificationDate>
+<a:Rect>((-63555,-23126), (-56772,-19607))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o54"/>
+</c:Object>
+</o:AssociationSymbol>
+<o:AssociationSymbol Id="o34">
+<a:CreationDate>1764064358</a:CreationDate>
+<a:ModificationDate>1764064412</a:ModificationDate>
+<a:Rect>((-16031,-17968), (8696,-14969))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o55"/>
+</c:Object>
+</o:AssociationSymbol>
+<o:EntitySymbol Id="o40">
+<a:CreationDate>1764064432</a:CreationDate>
+<a:ModificationDate>1764064641</a:ModificationDate>
+<a:IconMode>-1</a:IconMode>
+<a:Rect>((-37738,-7259), (-25664,-2465))</a:Rect>
+<a:LineColor>11184640</a:LineColor>
+<a:FillColor>16777136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N
+EntityPrimaryAttribute 0 Arial,8,U
+Identifiers 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Entity Ref="o56"/>
+</c:Object>
+</o:EntitySymbol>
+<o:AssociationSymbol Id="o41">
+<a:CreationDate>1764064533</a:CreationDate>
+<a:ModificationDate>1764064647</a:ModificationDate>
+<a:Rect>((-19007,-5650), (-13234,-2131))</a:Rect>
+<a:LineColor>16744576</a:LineColor>
+<a:FillColor>16765136</a:FillColor>
+<a:ShadowColor>12632256</a:ShadowColor>
+<a:FontList>STRN 0 Arial,8,N
+DISPNAME 0 Arial,8,N
+Attributes 0 Arial,8,N
+LABL 0 Arial,8,N</a:FontList>
+<a:BrushStyle>6</a:BrushStyle>
+<a:GradientFillMode>65</a:GradientFillMode>
+<a:GradientEndColor>16777215</a:GradientEndColor>
+<c:Object>
+<o:Association Ref="o57"/>
+</c:Object>
+</o:AssociationSymbol>
+</c:Symbols>
+</o:ConceptualDiagram>
+</c:ConceptualDiagrams>
+<c:DefaultDiagram>
+<o:ConceptualDiagram Ref="o7"/>
+</c:DefaultDiagram>
+<c:Entities>
+<o:Entity Id="o45">
+<a:ObjectID>5505C466-C6FD-4BC9-8AC0-DCAD32880579</a:ObjectID>
+<a:Name>USER_LIST</a:Name>
+<a:Code>USER_LIST</a:Code>
+<a:CreationDate>1763990341</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075647</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o58">
+<a:ObjectID>388E56A2-2CF5-40D0-8E67-FB0C94615B44</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064864</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064867</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o59"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o58"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o59">
+<a:ObjectID>59357E43-7CF6-41FE-A3D3-3BAA00AD31C4</a:ObjectID>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064867</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o60"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o61">
+<a:ObjectID>D695290E-3EC8-4B44-9F02-8809982A0A0F</a:ObjectID>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990391</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o62"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o63">
+<a:ObjectID>D61E0D05-7451-4048-B290-658523EA51BE</a:ObjectID>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990391</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o64"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o46">
+<a:ObjectID>D2163478-B911-494A-88AC-48B2D645851E</a:ObjectID>
+<a:Name>Foods</a:Name>
+<a:Code>FOODS</a:Code>
+<a:CreationDate>1763990405</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064829</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o65">
+<a:ObjectID>90E2C45D-C910-445E-B617-4D4B319FD78D</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064826</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064829</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o66"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o65"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o66">
+<a:ObjectID>8E08DC63-3734-4158-8627-9BFC26963391</a:ObjectID>
+<a:CreationDate>1763990407</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064829</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o67"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o68">
+<a:ObjectID>AC47F123-78DE-4883-B6BD-18909300571D</a:ObjectID>
+<a:CreationDate>1763990407</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990426</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o69"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o47">
+<a:ObjectID>5AD8E6A4-C372-4CC2-9F1D-BA99E5AFA255</a:ObjectID>
+<a:Name>Regime</a:Name>
+<a:Code>REGIME</a:Code>
+<a:CreationDate>1763990442</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064842</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o70">
+<a:ObjectID>42542798-27DB-47AB-94E5-D7515FF148E8</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064839</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064842</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o71"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o70"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o71">
+<a:ObjectID>C652FCF4-E864-4384-8873-935D9DAC512A</a:ObjectID>
+<a:CreationDate>1763990444</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064842</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o72"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o73">
+<a:ObjectID>C34A9496-1F69-4CC4-95EB-83B52F523987</a:ObjectID>
+<a:CreationDate>1763990546</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990566</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o74"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o48">
+<a:ObjectID>D12EFF40-62A3-4751-8223-ACE4E549BB2B</a:ObjectID>
+<a:Name>Recipe</a:Name>
+<a:Code>RECIPE</a:Code>
+<a:CreationDate>1763990476</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064836</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o75">
+<a:ObjectID>A45DE596-CDEC-4C6D-86D5-7946C78330F3</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064830</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064836</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o76"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o75"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o76">
+<a:ObjectID>9381FA6D-ECEF-4CCC-BE41-5B993448180F</a:ObjectID>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064836</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o77"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o78">
+<a:ObjectID>AE2585DB-589E-4981-8FEF-6DC5DF5FE4C5</a:ObjectID>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990509</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o79"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o80">
+<a:ObjectID>30B01D60-A9B4-4BD7-B842-2A62E90E85ED</a:ObjectID>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990509</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o81"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o82">
+<a:ObjectID>85124532-E924-41C7-A62E-B2F2F26667C1</a:ObjectID>
+<a:CreationDate>1763991691</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991803</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o83"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o84">
+<a:ObjectID>1AE71BE3-BE12-4A20-AB31-C7F1CC43897F</a:ObjectID>
+<a:CreationDate>1764063305</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764063354</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o85"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o49">
+<a:ObjectID>EA70B297-405F-463C-97AC-2C8433E99FD6</a:ObjectID>
+<a:Name>Country</a:Name>
+<a:Code>COUNTRY</a:Code>
+<a:CreationDate>1763990818</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064850</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o86">
+<a:ObjectID>681E670A-6CBE-4B06-AC17-7C40A7C72A4F</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064847</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064850</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o87"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o86"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o87">
+<a:ObjectID>CAB3A1EE-7C1F-409D-8B03-9A19618A4139</a:ObjectID>
+<a:CreationDate>1763990822</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064850</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o88"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o89">
+<a:ObjectID>267F5C40-6AC0-42A7-B93C-2011DE669251</a:ObjectID>
+<a:CreationDate>1763990822</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991086</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o90"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o53">
+<a:ObjectID>699A4C76-B5A4-4603-A21A-B4A5A49103EB</a:ObjectID>
+<a:Name>Dish</a:Name>
+<a:Code>DISH</a:Code>
+<a:CreationDate>1764063014</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075236</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o91">
+<a:ObjectID>1E664FBE-512E-448F-B66A-EB19FDBBB845</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064843</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064846</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o92"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o91"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o92">
+<a:ObjectID>55DB639F-541A-42B8-BF44-07035F14A2FE</a:ObjectID>
+<a:CreationDate>1764063048</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064846</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o93"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o94">
+<a:ObjectID>DC2D1F36-4FBD-4C00-8B7D-4BA2967DAD59</a:ObjectID>
+<a:CreationDate>1764063048</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764063082</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o95"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+<o:Entity Id="o56">
+<a:ObjectID>69629765-65F7-4088-B46E-784190F99F9B</a:ObjectID>
+<a:Name>Order</a:Name>
+<a:Code>ORDER</a:Code>
+<a:CreationDate>1764064432</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064863</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifiers>
+<o:Identifier Id="o96">
+<a:ObjectID>80228B5C-0002-4F9B-9AC8-38711AD018AD</a:ObjectID>
+<a:Name>Identifiant_1</a:Name>
+<a:Code>IDENTIFIANT_1</a:Code>
+<a:CreationDate>1764064859</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064863</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Identifier.Attributes>
+<o:EntityAttribute Ref="o97"/>
+</c:Identifier.Attributes>
+</o:Identifier>
+</c:Identifiers>
+<c:PrimaryIdentifier>
+<o:Identifier Ref="o96"/>
+</c:PrimaryIdentifier>
+<c:Attributes>
+<o:EntityAttribute Id="o97">
+<a:ObjectID>E17B941B-E9F1-4CA7-9246-B2DCE6D83290</a:ObjectID>
+<a:CreationDate>1764064440</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064863</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o98"/>
+</c:DataItem>
+</o:EntityAttribute>
+<o:EntityAttribute Id="o99">
+<a:ObjectID>3AB9A290-CAFE-4E38-A9D9-5FCF735DCABB</a:ObjectID>
+<a:CreationDate>1764064440</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064492</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:DataItem>
+<o:DataItem Ref="o100"/>
+</c:DataItem>
+</o:EntityAttribute>
+</c:Attributes>
+</o:Entity>
+</c:Entities>
+<c:DataItems>
+<o:DataItem Id="o60">
+<a:ObjectID>22F39698-E13C-43C0-9D95-45E9A952BE91</a:ObjectID>
+<a:Name>USER_LIST_ID</a:Name>
+<a:Code>USER_LIST_ID</a:Code>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075647</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o62">
+<a:ObjectID>769D490D-1B4B-4A98-9D53-62BA768D9CEE</a:ObjectID>
+<a:Name>USER_LIST_Name</a:Name>
+<a:Code>USER_LIST_NAME</a:Code>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075647</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o64">
+<a:ObjectID>E461C14C-B7C8-44FD-9B10-AAE2D55D72D9</a:ObjectID>
+<a:Name>USER_LIST_Pass</a:Name>
+<a:Code>USER_LIST_PASS</a:Code>
+<a:CreationDate>1763990345</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075647</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o67">
+<a:ObjectID>5783599A-8DF6-4D5A-84CD-5C9DD8112481</a:ObjectID>
+<a:Name>Foods_ID</a:Name>
+<a:Code>FOODS_ID</a:Code>
+<a:CreationDate>1763990407</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068207</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o69">
+<a:ObjectID>94624305-0EE1-4B96-B4C4-89442FD1DEC9</a:ObjectID>
+<a:Name>Foods_Name</a:Name>
+<a:Code>FOODS_NAME</a:Code>
+<a:CreationDate>1763990407</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065190</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o72">
+<a:ObjectID>211D8B36-44BD-4882-8DE6-81D0021B098F</a:ObjectID>
+<a:Name>Regime_ID</a:Name>
+<a:Code>REGIME_ID</a:Code>
+<a:CreationDate>1763990444</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068213</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o77">
+<a:ObjectID>EE9FBA0A-29E2-4173-867B-FB50C5DC12F3</a:ObjectID>
+<a:Name>Recipe_ID</a:Name>
+<a:Code>RECIPE_ID</a:Code>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068186</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o79">
+<a:ObjectID>0220952B-5FAC-4353-9543-076AB2517863</a:ObjectID>
+<a:Name>Recipe_Name</a:Name>
+<a:Code>RECIPE_NAME</a:Code>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990509</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o81">
+<a:ObjectID>65740F51-C87A-480A-8AFA-855E76EAC7A4</a:ObjectID>
+<a:Name>Recipe_Price</a:Name>
+<a:Code>RECIPE_PRICE</a:Code>
+<a:CreationDate>1763990479</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990509</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o74">
+<a:ObjectID>5E97D4EA-C821-424E-B131-92BD114A9B7C</a:ObjectID>
+<a:Name>Regime_Name</a:Name>
+<a:Code>REGIME_NAME</a:Code>
+<a:CreationDate>1763990546</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065195</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o101">
+<a:ObjectID>149FD401-AFE1-48C9-A91E-27AC382ABCF6</a:ObjectID>
+<a:Name>Element_ID</a:Name>
+<a:Code>ELEMENT_ID</a:Code>
+<a:CreationDate>1763990624</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990793</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>N</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o102">
+<a:ObjectID>C53EBD3A-84FC-4977-9B3A-5DF5C2406A18</a:ObjectID>
+<a:Name>Element_Name</a:Name>
+<a:Code>ELEMENT_NAME</a:Code>
+<a:CreationDate>1763990624</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763990793</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT50</a:DataType>
+<a:Length>50</a:Length>
+</o:DataItem>
+<o:DataItem Id="o88">
+<a:ObjectID>B9B9F2FB-59C9-4016-AFFA-4C59019794C1</a:ObjectID>
+<a:Name>Country_ID</a:Name>
+<a:Code>COUNTRY_ID</a:Code>
+<a:CreationDate>1763990822</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068202</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o90">
+<a:ObjectID>D35B7B24-2BAA-46CF-A1AD-FDA0AC5FB84A</a:ObjectID>
+<a:Name>Country_Name</a:Name>
+<a:Code>COUNTRY_NAME</a:Code>
+<a:CreationDate>1763990822</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065184</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o103">
+<a:ObjectID>475B147C-4064-479C-AD69-CE614CD18AC6</a:ObjectID>
+<a:Name>User_Shopping_cart_QUANTITE_PANIER</a:Name>
+<a:Code>USER_SHOPPING_CART_QUANTITE_PANIER</a:Code>
+<a:CreationDate>1763991114</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064378</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>I</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o83">
+<a:ObjectID>622A1C49-13B0-4C67-9A29-2B0E56E1CFC9</a:ObjectID>
+<a:Name>Recipe_Weight</a:Name>
+<a:Code>RECIPE_WEIGHT</a:Code>
+<a:CreationDate>1763991691</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065173</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>N</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o104">
+<a:ObjectID>158E430D-9017-4CFE-B356-600AF179B368</a:ObjectID>
+<a:Name>qzdzqd</a:Name>
+<a:Code>QZDZQD</a:Code>
+<a:CreationDate>1763996598</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763996617</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:DataItem>
+<o:DataItem Id="o93">
+<a:ObjectID>52F0A128-962F-465A-BFC3-3892DA24E5CC</a:ObjectID>
+<a:Name>Dish_ID</a:Name>
+<a:Code>DISH_ID</a:Code>
+<a:CreationDate>1764063048</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075236</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o95">
+<a:ObjectID>C326A0AC-D43E-43A7-BBB1-791C4935435B</a:ObjectID>
+<a:Name>Dish_Name</a:Name>
+<a:Code>DISH_NAME</a:Code>
+<a:CreationDate>1764063048</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075236</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o85">
+<a:ObjectID>4EAF4E6C-A73B-4826-A287-6A86EA4537B2</a:ObjectID>
+<a:Name>Recipe_Quantity_of_product</a:Name>
+<a:Code>RECIPE_QUANTITY_OF_PRODUCT</a:Code>
+<a:CreationDate>1764063305</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764075362</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>I</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o98">
+<a:ObjectID>2EA14745-4692-4A9E-AA4F-BF82CF07408A</a:ObjectID>
+<a:Name>Order_ID</a:Name>
+<a:Code>ORDER_ID</a:Code>
+<a:CreationDate>1764064440</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068238</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+<o:DataItem Id="o100">
+<a:ObjectID>7C0EB87F-D85F-4168-93BA-E8712CFBD6E5</a:ObjectID>
+<a:Name>Order_Name</a:Name>
+<a:Code>ORDER_NAME</a:Code>
+<a:CreationDate>1764064440</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064630</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:DataType>TXT</a:DataType>
+</o:DataItem>
+</c:DataItems>
+<c:Associations>
+<o:Association Id="o50">
+<a:ObjectID>6B85A0F6-6644-436E-B0CC-3917406A7A0B</a:ObjectID>
+<a:Name>Get food</a:Name>
+<a:Code>GET_FOOD</a:Code>
+<a:CreationDate>1763991445</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991495</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:Association>
+<o:Association Id="o51">
+<a:ObjectID>7C4E971A-F2A9-4273-8BEE-4A08C01F8FC4</a:ObjectID>
+<a:Name>Get Regime</a:Name>
+<a:Code>GET_REGIME</a:Code>
+<a:CreationDate>1763991530</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991638</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:Association>
+<o:Association Id="o52">
+<a:ObjectID>19EE0B38-D856-40FB-BBDB-DF67F9132096</a:ObjectID>
+<a:Name>Get Country</a:Name>
+<a:Code>GET_COUNTRY</a:Code>
+<a:CreationDate>1763991814</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991875</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:Association>
+<o:Association Id="o54">
+<a:ObjectID>86495185-9EC7-40AF-B68A-7B9E5C7CAD59</a:ObjectID>
+<a:Name>Get Origine</a:Name>
+<a:Code>GET_ORIGINE</a:Code>
+<a:CreationDate>1764063097</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764063187</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:Association>
+<o:Association Id="o55">
+<a:ObjectID>676BBEF5-2F24-45C5-B722-CFCBB79EEFC3</a:ObjectID>
+<a:Name>User_Shopping_cart</a:Name>
+<a:Code>USER_SHOPPING_CART</a:Code>
+<a:CreationDate>1764064358</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064407</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<c:Attributes>
+<o:AssociationAttribute Id="o105">
+<a:ObjectID>398C2DAA-2B44-44A8-A794-B4CA46C94CDA</a:ObjectID>
+<a:CreationDate>1764064362</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064384</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:BaseAttribute.Mandatory>1</a:BaseAttribute.Mandatory>
+<c:DataItem>
+<o:DataItem Ref="o103"/>
+</c:DataItem>
+</o:AssociationAttribute>
+</c:Attributes>
+</o:Association>
+<o:Association Id="o57">
+<a:ObjectID>2EC22832-C072-4926-A221-5708F0DE7844</a:ObjectID>
+<a:Name>Get Order</a:Name>
+<a:Code>GET_ORDER</a:Code>
+<a:CreationDate>1764064533</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064618</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+</o:Association>
+</c:Associations>
+<c:AssociationsLinks>
+<o:AssociationLink Id="o11">
+<a:ObjectID>BAA3ED41-0F2D-4EA6-A162-71A085DBF597</a:ObjectID>
+<a:CreationDate>1763991445</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991467</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o50"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o46"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o14">
+<a:ObjectID>15EE943F-4705-4423-890C-90906F69B598</a:ObjectID>
+<a:CreationDate>1763991445</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991463</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o50"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o48"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o17">
+<a:ObjectID>C8897959-AB87-4A01-B156-4DF4881FCF66</a:ObjectID>
+<a:CreationDate>1763991530</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991638</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,1</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o51"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o48"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o20">
+<a:ObjectID>63F5ADF7-6DDD-4CC6-B58B-90B90D485031</a:ObjectID>
+<a:CreationDate>1763991530</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991610</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o51"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o47"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o24">
+<a:ObjectID>A0B62AA0-C5CE-4614-B4F9-EC8009033789</a:ObjectID>
+<a:CreationDate>1763991814</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991840</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o52"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o49"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o26">
+<a:ObjectID>D46C3CCC-DC07-451F-9F6F-8430822216E9</a:ObjectID>
+<a:CreationDate>1763991814</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763991846</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,1</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o52"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o48"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o30">
+<a:ObjectID>3AB2A8F0-1179-4F44-B430-1CDFFC8E5EFC</a:ObjectID>
+<a:CreationDate>1764063097</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764063181</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o54"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o53"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o32">
+<a:ObjectID>15916E13-980A-4A55-81CD-BE70127A9FAE</a:ObjectID>
+<a:CreationDate>1764063097</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764063187</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,1</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o54"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o48"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o35">
+<a:ObjectID>7DEE5ABE-B660-4937-B6D5-3E68C930ADE5</a:ObjectID>
+<a:CreationDate>1764064358</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064407</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o55"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o48"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o38">
+<a:ObjectID>65D9C5F5-51D2-49C0-96BB-6553834CF78E</a:ObjectID>
+<a:CreationDate>1764064358</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064401</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o55"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o45"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o42">
+<a:ObjectID>B1E77B3D-1051-4792-83AA-F8E05126DD76</a:ObjectID>
+<a:CreationDate>1764064533</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064572</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,n</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o57"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o56"/>
+</c:Object2>
+</o:AssociationLink>
+<o:AssociationLink Id="o44">
+<a:ObjectID>EA42E64B-2A4D-4DA1-8446-7626A60C6704</a:ObjectID>
+<a:CreationDate>1764064533</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764064595</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:Cardinality>1,1</a:Cardinality>
+<c:Object1>
+<o:Association Ref="o57"/>
+</c:Object1>
+<c:Object2>
+<o:Entity Ref="o45"/>
+</c:Object2>
+</o:AssociationLink>
+</c:AssociationsLinks>
+<c:TargetModels>
+<o:TargetModel Id="o106">
+<a:ObjectID>1C6EB360-5ED1-4107-A7A5-8CBB324464CE</a:ObjectID>
+<a:Name>MLD Cuissine</a:Name>
+<a:Code>MLD_CUISSINE</a:Code>
+<a:CreationDate>1763992229</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1763992249</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetModelURL>file:///C|/Users/M.Banzet/Documents/GitHub/Projet_panier_A2_LYON_2025/PowerAMC/MLD Cuissine.mld</a:TargetModelURL>
+<a:TargetModelID>1FCBFB97-F6A0-4BC6-A873-909072247E2C</a:TargetModelID>
+<a:TargetModelClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetModelClassID>
+<c:SessionShortcuts>
+<o:Shortcut Ref="o3"/>
+</c:SessionShortcuts>
+</o:TargetModel>
+<o:TargetModel Id="o107">
+<a:ObjectID>4313AD43-C037-4FAE-BE0F-5E34DB4ED2C5</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764064951</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065134</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetModelURL>file:///C|/Users/M.Banzet/Documents/GitHub/Projet_panier_A2_LYON_2025/PowerAMC/MCD Cuissine.mld</a:TargetModelURL>
+<a:TargetModelID>F190ABD3-A907-42B9-84C3-A5B8311C40C2</a:TargetModelID>
+<a:TargetModelClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetModelClassID>
+<c:SessionShortcuts>
+<o:Shortcut Ref="o4"/>
+</c:SessionShortcuts>
+</o:TargetModel>
+<o:TargetModel Id="o108">
+<a:ObjectID>CBB42753-765E-41A5-993E-AC0068EFA1BD</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764065270</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764065284</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetModelURL>file:///C|/Users/M.Banzet/Documents/GitHub/Projet_panier_A2_LYON_2025/PowerAMC/MCD Cuissine.mld</a:TargetModelURL>
+<a:TargetModelID>54ACE584-4D96-4186-8800-C4B1434891C5</a:TargetModelID>
+<a:TargetModelClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetModelClassID>
+<c:SessionShortcuts>
+<o:Shortcut Ref="o5"/>
+</c:SessionShortcuts>
+</o:TargetModel>
+<o:TargetModel Id="o109">
+<a:ObjectID>DDC7DBF0-99E3-47B5-9C3D-5BD34F98E1C8</a:ObjectID>
+<a:Name>MCD Cuissine</a:Name>
+<a:Code>MCD_CUISSINE</a:Code>
+<a:CreationDate>1764068267</a:CreationDate>
+<a:Creator>M.Banzet</a:Creator>
+<a:ModificationDate>1764068275</a:ModificationDate>
+<a:Modifier>M.Banzet</a:Modifier>
+<a:TargetModelURL>file:///C|/Users/M.Banzet/Documents/GitHub/Projet_panier_A2_LYON_2025/PowerAMC/MCD Cuissine.mld</a:TargetModelURL>
+<a:TargetModelID>D6B12EA7-2A56-4EAE-B079-FB2F10B10F63</a:TargetModelID>
+<a:TargetModelClassID>5F45F978-C4F3-4E35-A3FC-AF3318663A0F</a:TargetModelClassID>
+<c:SessionShortcuts>
+<o:Shortcut Ref="o6"/>
+</c:SessionShortcuts>
+</o:TargetModel>
+</c:TargetModels>
+</o:Model>
+</c:Children>
+</o:RootObject>
+
+</Model>
